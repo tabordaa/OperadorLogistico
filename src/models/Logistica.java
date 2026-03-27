@@ -222,12 +222,6 @@ public class Logistica extends JFrame implements ActionListener {
     }
 
     private void accionGuardar() {
-        /*
-         * String numero = txtNumero.getText().trim();
-         * String cliente = txtCliente.getText().trim();
-         * String pesoStr = txtPeso.getText().trim();
-         * String distanciaStr = txtDistancia.getText().trim();
-         */
 
         String numero = txtNumero.getText();
         String cliente = txtCliente.getText();
